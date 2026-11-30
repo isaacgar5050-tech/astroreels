@@ -418,7 +418,7 @@
    "row": "fantasia",
    "meta": "Serie animada · Fantasía",
    "syn": "En la manada, todos creen que Kael es el lobo más débil porque es el más pobre… hasta que la luna llena revela sus ojos dorados: el Alfa verdadero.",
-   "info": "EPISODIOS 1–37 DISPONIBLES · LOS DEMÁS EN PRODUCCIÓN",
+   "info": "EPISODIOS 1–38 DISPONIBLES · LOS DEMÁS EN PRODUCCIÓN",
    "eps": [
     {
      "title": "El más débil",
@@ -568,6 +568,10 @@
    {
     "title": "A la vista de todas",
     "media": "alfa-ep37-a-la-vista-de-todas-ligero.mp4"
+   },
+   {
+    "title": "Todas a la vez",
+    "media": "alfa-ep38-todas-a-la-vez-ligero.mp4"
    }
        ]   
   }
