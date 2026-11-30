@@ -418,7 +418,7 @@
    "row": "fantasia",
    "meta": "Serie animada · Fantasía",
    "syn": "En la manada, todos creen que Kael es el lobo más débil porque es el más pobre… hasta que la luna llena revela sus ojos dorados: el Alfa verdadero.",
-   "info": "EPISODIOS 1–39 DISPONIBLES · LOS DEMÁS EN PRODUCCIÓN",
+   "info": "EPISODIOS 1–40 DISPONIBLES · LOS DEMÁS EN PRODUCCIÓN",
    "eps": [
     {
      "title": "El más débil",
@@ -576,6 +576,10 @@
    {
     "title": "La mayor",
     "media": "alfa-ep39-la-mayor-ligero.mp4"
+   },
+   {
+    "title": "El duelo del marcado",
+    "media": "alfa-ep40-el-duelo-del-marcado-ligero.mp4"
    }
        ]   
   }
