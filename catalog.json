@@ -418,7 +418,7 @@
    "row": "fantasia",
    "meta": "Serie animada · Fantasía",
    "syn": "En la manada, todos creen que Kael es el lobo más débil porque es el más pobre… hasta que la luna llena revela sus ojos dorados: el Alfa verdadero.",
-   "info": "EPISODIOS 1–45 DISPONIBLES · LOS DEMÁS EN PRODUCCIÓN",
+   "info": "EPISODIOS 1–46 DISPONIBLES · LOS DEMÁS EN PRODUCCIÓN",
    "eps": [
     {
      "title": "El más débil",
@@ -594,7 +594,8 @@
      "media": "alfa-ep43-la-finta-ligero.mp4"
     },
     {"title": "Dos gargantas", "media": "alfa-ep44-dos-gargantas-ligero.mp4"},
-    {"title": "La quebrada muda", "media": "alfa-ep45-la-quebrada-muda-ligero.mp4"}
+    {"title": "La quebrada muda", "media": "alfa-ep45-la-quebrada-muda-ligero.mp4"},
+    {"title": "El asalto total", "media": "alfa-ep46-el-asalto-total-ligero.mp4"}
             ]   
   }
  ]
