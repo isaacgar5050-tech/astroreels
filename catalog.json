@@ -599,6 +599,7 @@
     {"title": "Viene sola", "media": "alfa-ep47-viene-sola-ligero.mp4"},{"title": "El duelo", "media": "alfa-ep48-el-duelo-ligero.mp4"},{"title": "La última noche", "media": "alfa-ep49-la-ultima-noche-ligero.mp4"},
     {"title": "El alba del Alfa (FINAL)", "media": "alfa-ep50-el-alba-del-alfa-ligero.mp4"}
             ]   
-  }
+  },
+  {"id": "medallon", "title": "La hija del medallón", "cls": "p9", "row": "nuevo", "meta": "Serie animada · Drama", "syn": "Sofía, una joven sirvienta, lleva un medallón partido que era de su madre… y Don Ricardo reconoce en él a la hija que perdió hace dieciséis años.", "info": "NUEVA SERIE · EPISODIOS 1–4 DISPONIBLES", "free": 10, "eps": [{"title": "El medallón", "media": "medallon-ep01-el-medallon-ligero.mp4"}, {"title": "La fiesta se detiene", "media": "medallon-ep02-la-fiesta-se-detiene-ligero.mp4"}, {"title": "La prueba", "media": "medallon-ep03-la-prueba-ligero.mp4"}, {"title": "La otra mitad", "media": "medallon-ep04-la-otra-mitad-ligero.mp4"}]}
  ]
 }
